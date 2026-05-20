@@ -2,6 +2,11 @@ local/
 .DS_Store
 /cartridges/
 
+# Slurm / cluster job artifacts (may contain secrets or paths)
+*.slurm
+*.out
+*.err
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
